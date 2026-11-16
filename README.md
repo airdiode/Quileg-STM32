@@ -2,9 +2,9 @@
 
 > 一台会让电脑自己动手的小设备：**以标准 USB 键盘 + 鼠标的身份**，把编排好的操作真实地按出来。本项目是它的**前两代固件源码与上位机工具**，2024–2025 年的最终版本，现已归档。
 
-> 🌐 **在线主页**：<https://jianghui1974.github.io/Quileg-STM32/>　·　**源码**：<https://github.com/jianghui1974/Quileg-STM32>
+> 🌐 **在线主页**：<https://airdiode.github.io/Quileg-STM32/>　·　**源码**：<https://github.com/airdiode/Quileg-STM32>
 
-**English**: Quileg generations 1 (2024) and 2 (2025) — an STM32F103 based USB HID keyboard/mouse emulator driven over a 9600-bps serial line with 10-byte command packets. Firmware (final versions), the browser-based flow editor, the serial protocol spec, and documentation. Archived; the current project is [Quileg HID](https://jianghui1974.github.io/Quileg-HID/) (ESP32-S3, Bluetooth).
+**English**: Quileg generations 1 (2024) and 2 (2025) — an STM32F103 based USB HID keyboard/mouse emulator driven over a 9600-bps serial line with 10-byte command packets. Firmware (final versions), the browser-based flow editor, the serial protocol spec, and documentation. Archived.
 
 | 多种外壳版本（左：白/蓝/黄；右：紫色多机组合） | 通电使用中，OLED 显示运行状态 |
 |---|---|
@@ -20,15 +20,14 @@
 
 **它的边界很清楚**：只是代替手指去按键、点鼠标。不注入进程、不修改软件、不绕过任何逻辑，目标机上也**不需要安装任何客户端**。
 
-## 三代演进
+## 两代演进
 
 | 代 | 时间 | 形态 | 状态 |
 |---|---|---|---|
 | **第一代** | 2024-07 | STM32F103 + OLED 屏 + 按键，有线 USB 键鼠，做过黄/白/蓝三种外壳 | **本仓库**（最终版 `202407310055`） |
 | **第二代** | 2025-07 | 仍是 STM32F103；去掉屏幕，**新增蜂鸣器与 PA0 板上开关**，加了上电自检；外壳**内置 USB HUB**（三档旋钮切换连接方式：硬件已做、软件未开发），支持多机并排/堆叠 | **本仓库**（最终版 `202507251525`） |
-| 第三代 | 2026– | [Quileg HID](https://jianghui1974.github.io/Quileg-HID/)：ESP32-S3 + 蓝牙，目标从电脑换成手机，让 AI 直接操作 iPhone | 当前项目，**另有仓库** |
 
-同一个内核：**让设备以标准键盘和鼠标的身份工作**。前两代做的是插在电脑上的有线设备；第三代改走蓝牙，把目标换成了手机。
+同一个内核：**让设备以标准键盘和鼠标的身份工作**。两代都是插在电脑上的有线设备，差别在外壳、屏幕、按键与上电自检。
 
 ## ⚠️ 上手前必读：第二代固件带"上电自检"
 
@@ -101,8 +100,6 @@ Quileg-STM32/
 - **"多机并联"靠硬件不靠固件**：多块板子装在一个外壳里，经**内置 USB HUB** 汇成一根线上到电脑（电脑看到多组独立键鼠）；固件没有主从/同步协议，每块板子各自收自己的串口命令——网页助手**选不同串口 + 开多个浏览器页面**分别控制。
 - 流程是**开环**的：设备不知道自己点了什么、结果对不对；成败靠人看屏幕。
 
-这些限制正是第三代换路（ESP32-S3 + 蓝牙 + 投屏 + AI 闭环）的原因。
-
 ## 维护状态
 
 **已归档，不再维护。** 这是 2024–2025 年的最终版本，按"原样"公开，用于学习、复刻和留档：
@@ -119,6 +116,5 @@ Quileg-STM32/
 
 ## 相关链接
 
-- 当前项目（第三代）：**https://jianghui1974.github.io/Quileg-HID/**
 - 作者其他作品：https://www.godar.cn
 - 联系：contact@airdiode.com

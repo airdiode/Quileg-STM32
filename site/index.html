@@ -26,7 +26,7 @@
     <a href="#docs">文档</a>
     <a href="#faq">常见问题</a>
   </nav>
-  <a class="btn btn-ghost btn-sm" data-repo href="https://github.com/jianghui1974/Quileg-STM32">GitHub</a>
+  <a class="btn btn-ghost btn-sm" data-repo href="https://github.com/airdiode/Quileg-STM32">GitHub</a>
 </header>
 
 <main>
@@ -46,7 +46,7 @@
       <span>MIT</span><span>STM32F103C8T6</span><span>USB HID 复合设备</span><span>9600 串口</span><span>已归档</span>
     </div>
     <div class="cta-row">
-      <a class="btn" data-repo href="https://github.com/jianghui1974/Quileg-STM32">查看源码</a>
+      <a class="btn" data-repo href="https://github.com/airdiode/Quileg-STM32">查看源码</a>
       <a class="btn btn-ghost" href="#start">快速开始</a>
     </div>
   </div>
@@ -59,7 +59,6 @@
 <section class="notice">
   <div class="notice-inner">
     <p><strong>先说明白：</strong>这是已停止维护的历史项目，前两代当年未公开发布，现在按“原样”开源，用于学习、复刻与留档。<strong>不提供技术支持与维护</strong>，也不提供任何补丁。</p>
-    <p>当前项目是第三代 <a href="https://jianghui1974.github.io/Quileg-HID/">Quileg HID</a>——ESP32-S3 走蓝牙，目标从电脑换成手机，让 AI 直接操作 iPhone。</p>
   </div>
 </section>
 
@@ -158,14 +157,14 @@
   </div>
 
   <p class="assistant-note">截图是在<strong>没有连接设备</strong>的情况下跑起来的——界面本身可以随便点；真正执行需要插上板子，并在 Chrome / Edge 里授权串口。</p>
-  <p class="assistant-link"><a class="btn btn-ghost btn-sm" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/tools/web-assistant/quileg-assistant.html">下载仓库里的助手，自己点一点</a></p>
+  <p class="assistant-link"><a class="btn btn-ghost btn-sm" href="https://github.com/airdiode/Quileg-STM32/blob/main/tools/web-assistant/quileg-assistant.html">下载仓库里的助手，自己点一点</a></p>
 </section>
 
 <section id="lineage" class="alt">
   <div class="section-head">
     <p class="kicker">两代</p>
     <h2>同一个内核，两次演进</h2>
-    <p class="sub">都是 STM32F103 + USB HID 复合键鼠；第三代才换掉整个形态。</p>
+    <p class="sub">都是 STM32F103 + USB HID 复合键鼠，差别在外壳、屏幕、按键与上电自检。</p>
   </div>
 
   <div class="gen-list">
@@ -185,15 +184,6 @@
         <li>去掉屏幕，新增 <strong>蜂鸣器（PA4）</strong>与 <strong>PA0 板上开关</strong></li>
         <li>外壳<strong>内置 USB HUB</strong>：多块板子并排/堆叠，一根线出到电脑，上位机开多个页面分别控制</li>
         <li>固件带一段<strong>上电自检</strong>（会按一次截屏快捷键；不提供补丁，需自行改源码）</li>
-      </ul>
-    </article>
-    <article class="gen gen-next">
-      <div class="gen-year">2026 · 第三代</div>
-      <h3>Quileg HID</h3>
-      <ul>
-        <li>换成 ESP32-S3，走<strong>蓝牙</strong>，不再插线</li>
-        <li>目标从电脑换成手机：AirPlay 投屏 + AI 闭环操作 iPhone</li>
-        <li>独立项目：<a href="https://jianghui1974.github.io/Quileg-HID/">jianghui1974.github.io/Quileg-HID</a></li>
       </ul>
     </article>
   </div>
@@ -270,7 +260,7 @@
     另外坐标是<strong>相对的</strong>（每帧 ≤ ±127），所以流程里要先“归位”再相对移动。
   </p>
 
-  <p class="proto-link"><a class="btn btn-ghost btn-sm" data-doc="protocol.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/protocol.md">读完整协议文档</a></p>
+  <p class="proto-link"><a class="btn btn-ghost btn-sm" data-doc="protocol.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/protocol.md">读完整协议文档</a></p>
 </section>
 
 <section id="docs">
@@ -284,28 +274,28 @@
     <a class="doc-card" href="commands.html">
       <h3>命令字典 <span aria-hidden="true">→</span></h3><p>完整字节命令表 + 逐字节拆解（本页）</p>
     </a>
-    <a class="doc-card" data-doc="protocol.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/protocol.md">
+    <a class="doc-card" data-doc="protocol.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/protocol.md">
       <h3>串口协议</h3><p>帧结构、字段、键码表、时序与丢帧约束</p>
     </a>
-    <a class="doc-card" data-doc="hardware.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/hardware.md">
+    <a class="doc-card" data-doc="hardware.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/hardware.md">
       <h3>硬件说明</h3><p>引脚与脚号、USB 描述符、两代差异、主控板说明</p>
     </a>
-    <a class="doc-card" data-doc="architecture.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/architecture.md">
+    <a class="doc-card" data-doc="architecture.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/architecture.md">
       <h3>固件结构</h3><p>分层、启动流程、数据通路、已知限制</p>
     </a>
-    <a class="doc-card" data-doc="build-and-flash.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/build-and-flash.md">
+    <a class="doc-card" data-doc="build-and-flash.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/build-and-flash.md">
       <h3>编译与烧录</h3><p>CubeIDE 导入、ST-Link、usbd_hid 覆盖、救砖</p>
     </a>
-    <a class="doc-card" data-doc="history.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/history.md">
+    <a class="doc-card" data-doc="history.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/history.md">
       <h3>迭代史</h3><p>32 个工程版本时间线、两代代码差异</p>
     </a>
-    <a class="doc-card" data-doc="development-notes.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/development-notes.md">
+    <a class="doc-card" data-doc="development-notes.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/development-notes.md">
       <h3>开发备忘</h3><p>脚号与丝印、早期原型、项目副本流程</p>
     </a>
-    <a class="doc-card" data-doc="faq.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/faq.md">
+    <a class="doc-card" data-doc="faq.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/faq.md">
       <h3>常见问题</h3><p>能不能复刻、中文输入、多机并联、救砖</p>
     </a>
-    <a class="doc-card" data-doc="legal-and-safety.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/legal-and-safety.md">
+    <a class="doc-card" data-doc="legal-and-safety.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/legal-and-safety.md">
       <h3>使用边界</h3><p>合法使用、隐私、免责</p>
     </a>
   </div>
@@ -343,7 +333,7 @@
     </details>
     <details>
       <summary>为什么不再维护了？</summary>
-      <p>“稳定地替人点电脑”这件事已经被更好的形态取代：能用接口/网页拿数据就用接口，需要操作真实界面时则用投屏 + AI 闭环（第三代）。</p>
+      <p>这是 2024–2025 年的最终版本，按“原样”归档公开，用于学习、复刻与留档：不出补丁、不提供技术支持与维护。</p>
     </details>
   </div>
 </section>
@@ -352,8 +342,7 @@
   <h2>源码、上位机、协议，都在仓库里</h2>
   <p>MIT 许可（ST 组件保留原许可）。已归档，不再维护，但足够你把一台设备做出来。</p>
   <div class="cta-row center">
-    <a class="btn" data-repo href="https://github.com/jianghui1974/Quileg-STM32">打开仓库</a>
-    <a class="btn btn-ghost" href="https://jianghui1974.github.io/Quileg-HID/">看第三代 Quileg HID</a>
+    <a class="btn" data-repo href="https://github.com/airdiode/Quileg-STM32">打开仓库</a>
   </div>
 </section>
 
@@ -368,25 +357,24 @@
     <div>
       <h4>项目</h4>
       <ul>
-        <li><a data-repo href="https://github.com/jianghui1974/Quileg-STM32">源码仓库</a></li>
-        <li><a data-doc="history.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/history.md">迭代史</a></li>
-        <li><a href="https://jianghui1974.github.io/Quileg-HID/">第三代 Quileg HID</a></li>
+        <li><a data-repo href="https://github.com/airdiode/Quileg-STM32">源码仓库</a></li>
+        <li><a data-doc="history.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/history.md">迭代史</a></li>
       </ul>
     </div>
     <div>
       <h4>文档</h4>
       <ul>
-        <li><a data-doc="protocol.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/protocol.md">串口协议</a></li>
-        <li><a data-doc="build-and-flash.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/build-and-flash.md">编译与烧录</a></li>
-        <li><a data-doc="faq.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/faq.md">常见问题</a></li>
+        <li><a data-doc="protocol.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/protocol.md">串口协议</a></li>
+        <li><a data-doc="build-and-flash.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/build-and-flash.md">编译与烧录</a></li>
+        <li><a data-doc="faq.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/faq.md">常见问题</a></li>
       </ul>
     </div>
     <div>
       <h4>许可</h4>
       <ul>
-        <li><a href="https://github.com/jianghui1974/Quileg-STM32/blob/main/LICENSE">LICENSE（MIT）</a></li>
-        <li><a data-doc="licenses/README.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/licenses/README.md">第三方组件</a></li>
-        <li><a data-doc="legal-and-safety.md" href="https://github.com/jianghui1974/Quileg-STM32/blob/main/docs/legal-and-safety.md">使用边界</a></li>
+        <li><a href="https://github.com/airdiode/Quileg-STM32/blob/main/LICENSE">LICENSE（MIT）</a></li>
+        <li><a data-doc="licenses/README.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/licenses/README.md">第三方组件</a></li>
+        <li><a data-doc="legal-and-safety.md" href="https://github.com/airdiode/Quileg-STM32/blob/main/docs/legal-and-safety.md">使用边界</a></li>
       </ul>
     </div>
   </div>

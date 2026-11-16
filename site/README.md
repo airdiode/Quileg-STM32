@@ -1,6 +1,6 @@
 # 项目主页（静态站）
 
-`site/` 是 Quileg STM32 开源项目的**介绍页**，视觉风格与 [Quileg HID 官网](https://jianghui1974.github.io/Quileg-HID/) 保持一致，内容全部来自仓库内已核实的文档。
+`site/` 是 Quileg STM32 开源项目的**介绍页**，内容全部来自仓库内已核实的文档。
 
 ```
 site/
@@ -29,13 +29,13 @@ cd site && python3 -m http.server 8000
 本仓库用 **GitHub Actions** 部署 `site/`（`.github/workflows/pages.yml`）：
 
 - push 到 `main` 且改动 `site/**` 时自动部署；也可以在 Actions 里手动 `workflow_dispatch`
-- 线上地址：<https://jianghui1974.github.io/Quileg-STM32/>
+- 线上地址：<https://airdiode.github.io/Quileg-STM32/>
 - 为什么不用"分支部署"：Pages 的分支模式只允许仓库根目录或 `/docs`，**不支持 `/site` 子目录**
 
 ## 待补
 
 - 硬件资料（正在从 iCloud 取回）：拿到后会把引脚照片/接线示意补进文档，页面再按需加图。
-- 英文版：Quileg HID 官网有 `/en/`；本页目前只有中文，需要时可按同样结构加一份。
+- 英文版：本页目前只有中文，需要时可按同样结构加一份。
 
 ## 内容口径
 

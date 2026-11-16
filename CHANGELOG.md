@@ -41,6 +41,5 @@
 
 ## 未发布的部分
 
-- 第三代 **Quileg HID**（ESP32-S3 + 蓝牙 + AI）：独立项目，见 <https://jianghui1974.github.io/Quileg-HID/>。
 - 原理图 / PCB / BOM / 外壳文件、生产固件二进制、当年实际使用的业务流程文件。
 - 工作区中的实验工程（`newair`、`xtrfy_m4_ntr`）与历史备份目录。
