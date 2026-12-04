@@ -1,5 +1,7 @@
 # Quileg STM32（第一代 / 第二代）
 
+> **归档说明（2026-12-04）**：本仓库已设为 GitHub **归档**状态，即只读存档：不再维护、不接受 issue / PR、不提供补丁与技术支持。代码保持当年最终版原样；在线主页 <https://airdiode.github.io/Quileg-STM32/> 继续可访问。
+
 > 一台会让电脑自己动手的小设备：**以标准 USB 键盘 + 鼠标的身份**，把编排好的操作真实地按出来。本项目是它的**前两代固件源码与上位机工具**，2024–2025 年的最终版本，现已归档。
 
 > 🌐 **在线主页**：<https://airdiode.github.io/Quileg-STM32/>　·　**源码**：<https://github.com/airdiode/Quileg-STM32>
